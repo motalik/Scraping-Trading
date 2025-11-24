@@ -1,0 +1,84 @@
+{
+  "overall_sentiment": "Positive",
+  "sentiment_score": "0.7979964",
+  "urgency_level": 0.24242424242424243,
+  "crypto_categories": {
+    "bitcoin": 30,
+    "general": 17,
+    "ethereum": 11,
+    "nft": 6,
+    "market": 5
+  },
+  "key_events": [
+    {
+      "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple \u2013 BTC, ETH, and XRP rebound after recent downside pressure - FXStreet",
+      "sentiment": "Positive",
+      "sentiment_score": "0.7955463",
+      "urgency_factors": [],
+      "crypto_phrases": [],
+      "categories": [
+        "bitcoin",
+        "ethereum"
+      ],
+      "source": "FXStreet",
+      "published": "2025-11-24 03:16:48"
+    },
+    {
+      "title": "Bitcoin Price Prediction: Arthur Hayes Sees $250K, But My BTC Price Analysis Points to Bull Trap and $74K First - Finance Magnates",
+      "sentiment": "Positive",
+      "sentiment_score": "0.81498957",
+      "urgency_factors": [],
+      "crypto_phrases": [],
+      "categories": [
+        "bitcoin"
+      ],
+      "source": "Finance Magnates",
+      "published": "2025-11-24 11:16:53"
+    },
+    {
+      "title": "A Golden Chance To Buy Bitcoin BTC USD Price? Bears Retest A Key Loading Zone - Yahoo Finance",
+      "sentiment": "Positive",
+      "sentiment_score": "0.8070083",
+      "urgency_factors": [],
+      "crypto_phrases": [],
+      "categories": [
+        "bitcoin"
+      ],
+      "source": "Yahoo Finance",
+      "published": "2025-11-24 12:18:26"
+    },
+    {
+      "title": "Bitcoin recovers after crash: What BTC price may look like in 2026 - Fingerlakes1.com",
+      "sentiment": "Positive",
+      "sentiment_score": "0.80128205",
+      "urgency_factors": [
+        "market_move"
+      ],
+      "crypto_phrases": [],
+      "categories": [
+        "bitcoin",
+        "market"
+      ],
+      "source": "Fingerlakes1.com",
+      "published": "2025-11-24 17:26:09"
+    },
+    {
+      "title": "Bitcoin Price Prediction: BTC Price Tests Key Trendline Amid Potential Weekly Cup-and-Handle Pattern Toward $90K - Brave New Coin",
+      "sentiment": "Positive",
+      "sentiment_score": "0.8160845",
+      "urgency_factors": [],
+      "crypto_phrases": [],
+      "categories": [
+        "bitcoin"
+      ],
+      "source": "Brave New Coin",
+      "published": "2025-11-24 17:41:59"
+    }
+  ],
+  "recommendations": [
+    "\ud83d\udcc8 **SENTIMENT POSITIVO** - Buon momento per DCA o accumulo",
+    "\u20bf **BITCOIN DOMINANTE** - Focus su BTC come market leader"
+  ],
+  "articles_analyzed": 66,
+  "analysis_time": "2025-11-24 23:14:11"
+}

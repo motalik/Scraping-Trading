@@ -1,0 +1,84 @@
+{
+  "overall_sentiment": "Positive",
+  "sentiment_score": "0.80148196",
+  "urgency_level": 0.42,
+  "key_events": [
+    {
+      "title": "Gold rises over 1% on Fed cut hopes, US data in focus - Reuters",
+      "sentiment": "Positive",
+      "urgency_factors": [],
+      "key_phrases": [
+        "inBefore",
+        "States",
+        "\u2019 re",
+        "protect",
+        "Reject"
+      ],
+      "source": "Reuters",
+      "published": "2025-11-24 19:24:46"
+    },
+    {
+      "title": "Gold market analysis for November 24 - key intra-day price entry levels for active traders - KITCO",
+      "sentiment": "Positive",
+      "urgency_factors": [],
+      "key_phrases": [
+        "inBefore",
+        "States",
+        "\u2019 re",
+        "protect",
+        "Reject"
+      ],
+      "source": "KITCO",
+      "published": "2025-11-24 10:12:00"
+    },
+    {
+      "title": "Gold Prices Tight, Crude Oil Drops Amid Russia-Ukraine 'Peace Plan' Talks - BullionVault",
+      "sentiment": "Positive",
+      "urgency_factors": [
+        "risk"
+      ],
+      "key_phrases": [
+        "inBefore",
+        "States",
+        "\u2019 re",
+        "protect",
+        "Reject"
+      ],
+      "source": "BullionVault",
+      "published": "2025-11-24 13:57:32"
+    },
+    {
+      "title": "Gold price today, Monday, November 24: Gold holds below $4,100 despite rising hopes for rate reduction - Yahoo Finance",
+      "sentiment": "Positive",
+      "urgency_factors": [],
+      "key_phrases": [
+        "inBefore",
+        "States",
+        "\u2019 re",
+        "protect",
+        "Reject"
+      ],
+      "source": "Yahoo Finance",
+      "published": "2025-11-24 12:36:53"
+    },
+    {
+      "title": "Gold Steady as Market Weighs Chance of Another US Rate Cut - Bloomberg.com",
+      "sentiment": "Positive",
+      "urgency_factors": [],
+      "key_phrases": [
+        "inBefore",
+        "States",
+        "\u2019 re",
+        "protect",
+        "Reject"
+      ],
+      "source": "Bloomberg.com",
+      "published": "2025-11-24 17:00:46"
+    }
+  ],
+  "recommendations": [
+    "\ud83d\udcc8 Sentimento positivo - Monitora per entry points favorevoli"
+  ],
+  "articles_analyzed": 50,
+  "analysis_time": "2025-11-24 22:57:12"
+}
